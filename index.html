@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramkumar Nadar | Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Animated Tech Background -->
+    <div class="background-canvas" id="bg-canvas">
+        <div class="grid-overlay"></div>
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content container">
+            <a href="#hero" class="logo">RN<span class="dot">.</span></a>
+            
+            <div class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+
+            <div class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        <div class="scroll-progress"></div>
+    </nav>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay">
+        <div class="mobile-nav-links">
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#education" class="mobile-link">Education</a>
+            <a href="#skills" class="mobile-link">Skills</a>
+            <a href="#projects" class="mobile-link">Projects</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="container hero-content">
+                <p class="hero-greeting"><span class="code-tag">&lt;hello&gt;</span> I am</p>
+                <h1 class="hero-name">Ramkumar Nadar</h1>
+                
+                <div class="text-slider-wrapper">
+                    <h2 class="hero-title">
+                        <span class="slider-text">Electronics & Telecommunication Engineering Student</span>
+                        <span class="slider-text">Embedded Systems & IoT Enthusiast</span>
+                    </h2>
+                </div>
+
+                <p class="hero-description">
+                    Electronics & Telecommunication Engineering undergraduate with hands-on experience in embedded systems, IoT, and sensor-based projects. Skilled in designing and implementing real-world hardware solutions using microcontrollers, sensors, and communication modules.
+                </p>
+
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Contact Me</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section reveal-section">
+            <div class="container">
+                <h2 class="section-title">About Me<span class="dot">.</span></h2>
+                
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>I am an Electronics & Telecommunication Engineering student passionate about building real-world embedded systems and IoT solutions.</p>
+                        <p>I enjoy working with microcontrollers, sensors, and automation technologies to create smart systems that solve practical problems. My interests include robotics, automation, and real-time monitoring systems.</p>
+                        <p>I actively participate in hackathons and technical projects to improve my practical engineering skills.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education section reveal-section">
+            <div class="container">
+                <h2 class="section-title">Education<span class="dot">.</span></h2>
+                
+                <div class="timeline">
+                    <!-- Event 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Expected 2027</span>
+                            <h3 class="timeline-degree">Bachelor of Engineering (B.E) – Electronics & Telecommunication</h3>
+                            <p class="timeline-institution">Atharva College of Engineering, Malad (W), Mumbai</p>
+                        </div>
+                    </div>
+
+                    <!-- Event 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Feb 2023</span>
+                            <h3 class="timeline-degree">Higher Secondary Certificate</h3>
+                            <p class="timeline-institution">Valia College, DN Nagar, Andheri (W), Mumbai</p>
+                        </div>
+                    </div>
+
+                    <!-- Event 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Apr 2021</span>
+                            <h3 class="timeline-degree">Secondary School Certificate</h3>
+                            <p class="timeline-institution">Children Welfare Center High School, Versova, Andheri (W), Mumbai</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="skills section reveal-section">
+            <div class="container">
+                <h2 class="section-title">Technical Skills<span class="dot">.</span></h2>
+                
+                <div class="skills-grid">
+                    <!-- Embedded Systems -->
+                    <div class="skill-category card">
+                        <div class="card-icon"><i class="fa-solid fa-microchip"></i></div>
+                        <h3>Embedded Systems</h3>
+                        <ul class="skill-list">
+                            <li>ESP32</li>
+                            <li>STM32</li>
+                            <li>Arduino</li>
+                            <li>Raspberry Pi</li>
+                        </ul>
+                    </div>
+
+                    <!-- Electronics -->
+                    <div class="skill-category card">
+                        <div class="card-icon"><i class="fa-solid fa-plug"></i></div>
+                        <h3>Electronics</h3>
+                        <ul class="skill-list">
+                            <li>Sensor Interfacing</li>
+                            <li>Circuit Design</li>
+                            <li>Power Supply Integration</li>
+                        </ul>
+                    </div>
+
+                    <!-- Programming & Communication -->
+                    <div class="skill-category card">
+                        <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>Programming & Comm</h3>
+                        <ul class="skill-list">
+                            <li>C Programming</li>
+                            <li>Python (Basics)</li>
+                            <li>UART Serial Communication</li>
+                        </ul>
+                    </div>
+
+                    <!-- Tools & Platforms -->
+                    <div class="skill-category card">
+                        <div class="card-icon"><i class="fa-solid fa-toolbox"></i></div>
+                        <h3>Tools & Platforms</h3>
+                        <ul class="skill-list">
+                            <li>Arduino IDE</li>
+                            <li>Tinkercad</li>
+                            <li>Cirkit Designer</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="soft-skills-wrapper">
+                    <h3 class="subsection-title">Soft Skills & Interests</h3>
+                    <div class="badges-container">
+                        <span class="badge"><i class="fa-solid fa-users"></i> Teamwork</span>
+                        <span class="badge"><i class="fa-solid fa-arrows-rotate"></i> Adaptability</span>
+                        <span class="badge"><i class="fa-solid fa-comments"></i> Communication</span>
+                        <span class="badge"><i class="fa-solid fa-clock"></i> Time Management</span>
+                        <span class="badge"><i class="fa-solid fa-robot"></i> Robotics & Automation</span>
+                        <span class="badge"><i class="fa-solid fa-laptop-code"></i> Hackathons</span>
+                    </div>
+                    
+                    <div class="extracurricular mt-4">
+                        <h4 class="mb-2" style="color: var(--text-primary); font-family: var(--font-mono); font-size: 0.9rem;">EXTRA CURRICULAR:</h4>
+                        <ul class="clean-list">
+                            <li><i class="fa-solid fa-flask text-accent"></i> Research & Development Funded Project: <strong>ECOSENSE</strong></li>
+                            <li><i class="fa-solid fa-trophy text-accent"></i> Participated in multiple hackathons</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section reveal-section">
+            <div class="container">
+                <h2 class="section-title">Projects<span class="dot">.</span></h2>
+                
+                <div class="projects-grid">
+                    
+                    <!-- Project 1 -->
+                    <div class="project-card">
+                        <div class="project-year">2025</div>
+                        <div class="project-content">
+                            <h3 class="project-title">Smart IV Drip Monitoring & Auto Alert System</h3>
+                            <p class="project-desc">Healthcare monitoring prototype that detects IV flow rate and fluid level and sends automatic alerts.</p>
+                            <div class="project-tech">
+                                <span>STM32</span><span>ESP32</span><span>LDR Sensor</span><span>Laser Module</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card">
+                        <div class="project-year">2025</div>
+                        <div class="project-content">
+                            <h3 class="project-title">Smart Waste Segregation System</h3>
+                            <p class="project-desc">Automated waste classification system that detects and segregates metal, dry, and wet waste.</p>
+                            <div class="project-tech">
+                                <span>Arduino Uno</span><span>Inductive Sensor</span><span>Moisture Sensor</span><span>IR Sensor</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card">
+                        <div class="project-year">2025</div>
+                        <div class="project-content">
+                            <h3 class="project-title">Mini Weather Station</h3>
+                            <p class="project-desc">Measures temperature, humidity, pressure, and light intensity with real-time display on LCD 16x2 (I2C).</p>
+                            <div class="project-tech">
+                                <span>Raspberry Pi 3B+</span><span>DHT11</span><span>BMP280</span><span>LDR Sensor</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card">
+                        <div class="project-year">2024</div>
+                        <div class="project-content">
+                            <h3 class="project-title">Multipurpose Robot</h3>
+                            <p class="project-desc">Built a modular robot capable of fire detection, obstacle avoidance, and line following. Developed Android control app using MIT App Inventor with Bluetooth communication.</p>
+                            <div class="project-tech">
+                                <span>Robotics</span><span>Bluetooth</span><span>App Inventor</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="project-card">
+                        <div class="project-year">2024</div>
+                        <div class="project-content">
+                            <h3 class="project-title">Traffic Light Control System</h3>
+                            <p class="project-desc">Sequential traffic signal control system built using hardware components without microcontrollers.</p>
+                            <div class="project-tech">
+                                <span>IC4017</span><span>IC555</span><span>Relays</span><span>Circuit Design</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section reveal-section">
+            <div class="container">
+                <h2 class="section-title">Contact<span class="dot">.</span></h2>
+                
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h3>Let's build something together</h3>
+                        <p>I am currently open for opportunities, collaborations, and discussions about embedded systems and IoT projects.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <span class="contact-label">Email</span>
+                                    <a href="mailto:ramkumarnadar18@gmail.com" class="contact-value">ramkumarnadar18@gmail.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <span class="contact-label">Phone</span>
+                                    <a href="tel:+919167875519" class="contact-value">+91 9167875519</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <span class="contact-label">Location</span>
+                                    <span class="contact-value">Room No.53 Navin Sagar Kutir Sangh, 7 Bungalows, Andheri (W), Mumbai – 400061</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" required placeholder=" ">
+                            <label for="name">Name</label>
+                            <div class="input-line"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" required placeholder=" ">
+                            <label for="email">Email</label>
+                            <div class="input-line"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" rows="4" required placeholder=" "></textarea>
+                            <label for="message">Message</label>
+                            <div class="input-line"></div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            <span>Send Message</span>
+                            <i class="fa-regular fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">RN<span>.</span></div>
+            <p>&copy; 2026 Ramkumar Nadar. All Rights Reserved.</p>
+            <div class="footer-social">
+                <a href="#" class="social-link"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
